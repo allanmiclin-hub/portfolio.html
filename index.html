@@ -1,139 +1,104 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Alain Miclin Sinkwiye - Portfolio | Team Allan</title>
-<meta name="theme-color" content="#0a6b2e">
+<title>Alain Miclin - Portfolio</title>
 <style>
-*{box-sizing:border-box}
-body{font-family:Arial;margin:0;background:#f2f2f2;color:#222}
-.top{background:#0a6b2e;color:#fff;padding:30px 16px;text-align:center}
-.top h1{margin:5px 0;font-size:26px}
-.top p{margin:5px 0;opacity:.9}
-.photo{width:120px;height:120px;border-radius:50%;object-fit:cover;border:4px solid #fff;background:#fff;margin:0 auto;display:block}
-.card{background:#fff;margin:12px;padding:16px;border-radius:12px;box-shadow:0 2px 5px #ccc}
-h2{color:#0a6b2e;margin-top:0;font-size:20px}
-h3{margin:8px 0}
-.badge{background:#0a6b2e;color:#fff;padding:4px 10px;border-radius:20px;font-size:12px;display:inline-block;margin:3px}
-.badge.gold{background:#b8860b}
-.badge.dark{background:#333}
-button{background:#0a6b2e;color:#fff;border:none;padding:12px;width:100%;border-radius:8px;font-size:16px;margin-top:8px;cursor:pointer}
-button.green2{background:#25D366}
-button.dark{background:#333}
-a{color:#0a6b2e;text-decoration:none}
-.proj{border:1px solid #eee;border-radius:10px;padding:12px;margin-bottom:12px}
-.proj img{width:100%;border-radius:8px}
-.skill{margin:8px 0}
-.bar{background:#eee;border-radius:10px;overflow:hidden;height:10px}
-.fill{background:#0a6b2e;height:10px}
-.footer{text-align:center;font-size:12px;color:#777;padding:15px}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#0f172a;color:#fff;line-height:1.6}
+a{text-decoration:none;color:inherit}
+.container{max-width:900px;margin:0 auto;padding:20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.logo{font-size:22px;font-weight:bold}
+.logo span{color:#25D366}
+nav a{margin-left:18px;font-size:14px;opacity:.9}
+.hero{display:flex;gap:25px;align-items:center;background:#1e293b;border-radius:20px;padding:30px;margin:25px 0;flex-wrap:wrap}
+.hero img{width:180px;height:180px;border-radius:50%;object-fit:cover;border:5px solid #25D366}
+.hero h1{font-size:38px;line-height:1.1}
+.hero h1 span{color:#25D366}
+.hero p{color:#cbd5e1;margin:12px 0}
+.btn{display:inline-block;background:#25D366;color:#fff;padding:12px 22px;border-radius:30px;font-weight:bold;margin-right:10px;margin-top:8px}
+.btn.blue{background:#1565c0}
+.btn.dark{background:#111;border:1px solid #333}
+h2{font-size:26px;margin:30px 0 15px}
+h2 span{color:#25D366}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.card{background:#1e293b;border-radius:18px;padding:22px}
+.card h3{font-size:20px;margin-bottom:8px}
+.card p{color:#cbd5e1;font-size:14px}
+.tag{display:inline-block;background:#0f172a;border:1px solid #334155;padding:4px 10px;border-radius:20px;font-size:12px;margin:4px 4px 0 0}
+.skills{display:flex;flex-wrap:wrap;gap:10px}
+.skill{background:#1e293b;padding:10px 16px;border-radius:30px;font-size:14px}
+.contact{background:#1e293b;border-radius:20px;padding:30px;text-align:center;margin-top:30px}
+.contact p{color:#cbd5e1;margin:10px 0}
+footer{text-align:center;color:#64748b;font-size:13px;padding:25px 0}
+@media(max-width:650px){.grid{grid-template-columns:1fr}.hero h1{font-size:30px}header{flex-direction:column;gap:10px}}
 </style>
 </head>
 <body>
+<div class="container">
+<header>
+<div class="logo">ALAIN<span>.</span></div>
+<nav><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+</header>
 
-<div class="top">
-<img class="photo" src="me.jpg" alt="Alain Miclin Sinkwiye">
-<h1>ALAIN MICLIN SINKWIYE</h1>
-<p>💻 Computer Science Student | Builder | Team Allan</p>
-<p>Flexibility Transparency Honesty</p>
-<p style="font-weight:bold">🌍 Working Worldwide - I Reach You Wherever You Are</p>
-<span class="badge">HTML</span><span class="badge">CSS</span><span class="badge">JavaScript</span><span class="badge">Firebase</span><span class="badge">GitHub</span><span class="badge gold">Python</span>
-<br><br>
-<button onclick="window.open('https://wa.me/254790027580?text=Hi Alain, I saw your portfolio and I want to work with you','_blank')" style="background:#25D366">📲 WhatsApp Me - Kenya: +254 790 027 580</button>
-<button onclick="window.open('https://wa.me/27843215164?text=Hi Alain, I saw your portfolio and I want to work with you','_blank')" style="background:#128C7E">📲 WhatsApp Me - SA: +27 84 321 5164</button>
-<button class="dark" onclick="window.location.href='mailto:allanmiclin@gmail.com'">📧 Email Me</button>
+<div class="hero">
+<img src="me.jpg" onerror="this.src='https://allan-page.vercel.app/me.jpg'">
+<div style="flex:1;min-width:260px">
+<p style="color:#25D366;font-weight:bold">👋 HELLO, I AM</p>
+<h1>Alain <span>Miclin</span><br>Founder - Team Allan</h1>
+<p>I help Companies | business owners run their shops with a phone|Tablet |Computer- sales, stock, workers, profit. No paper, no stress. Together We Rise - Many Shops, One App.</p>
+<a class="btn" href="https://wa.me/254790027580?text=Hi%20Alain%2C%20I%20saw%20your%20portfolio" target="_blank">Chat on WhatsApp</a>
+<a class="btn blue" href="https://allan-page.vercel.app/" target="_blank">My Main Page</a>
+</div>
+</div>
+
+<h2 id="projects">My <span>Projects</span></h2>
+<div class="grid">
+<div class="card">
+<h3>🛞 TA Tyre Shop App</h3>
+<p>The app for tyre shops. Record sales, manage stock, track workers, see daily profit - all from your phone. Built for real shop owners in Kenya.</p>
+<div><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Vercel</span></div>
+<br><a class="btn blue" href="https://ta-tyre-app.vercel.app/" target="_blank">Open Live App →</a>
 </div>
 
 <div class="card">
-<h2>👋 About Me</h2>
-<p>I build <b>Web Apps that work on ANY device</b> - Phone, Tablet, Laptop & Desktop. No Play Store needed. Install in 1 tap, use anywhere.</p>
-<p>I build apps that solve <b>real problems for real people</b> all over the world wherever you are.</p>
-<p>I don't just learn theory - I turn it into working apps that groups,shops,businesses and companies use every day. From stokvels who need proof of money, to companies who need fast orders.</p>
-<p><b>My motto:</b> TOGETHER WE RISE • MANY FUNCTIONS, ONE PLATFORM</p>
-<p>🎓 2nd Year Computer Science - University of the People (UoPeople)<br>
-🛠️ Focus: Web Apps, Databases, Security & Roles, Testing<br>
-🌍 Location: Every where you are - Working Worldwide, 100% Remote via WhatsApp / Email / Video Call</p>
+<h3>🤝 Team Allan - Cooperative / Group App</h3>
+<p>Together We Rise - Many Shops, One App. A platform for shops and groups to work together, grow together, and support each other.</p>
+<div><span class="tag">Cooperative</span><span class="tag">Group App</span><span class="tag">Community</span></div>
+<br><a class="btn" href="https://allan-page.vercel.app/" target="_blank">Open Team Allan →</a>
 </div>
 
 <div class="card">
-<h2>🚀 My Projects - Live & Working</h2>
-<p style="text-align:center;background:#e8f5e9;padding:10px;border-radius:8px;font-weight:bold">✅ ALL MY APPS ARE WEB APPS<br><span style="font-weight:normal;font-size:13px">Works on Phone, Tablet, Laptop & Desktop - Install on Any Device - No Play Store</span></p>
-
-<div class="proj">
-<h3>🤝 1. TA GROUP APP - Stokvel / Group Management</h3>
-<p><span class="badge">LIVE</span> <span class="badge gold">MOST POPULAR</span> <span class="badge dark">WEB APP</span></p>
-<p><b>Problem:</b> Groups use paper books. Money gets lost. People fight about who paid.</p>
-<p><b>Solution:</b> An app where groups manage members, contributions, help given, and download official PDF proof.</p>
-<ul>
-<li>✅ Roles: Owner / Secretary / Member - View Only</li>
-<li>✅ Login with Username + Password + Group Code</li>
-<li>✅ Forgot Password with 6-digit email code + Account Lock for Security</li>
-<li>✅ Payment proof photo + Pending Approval</li>
-<li>✅ Activity Log - Who did what?</li>
-<li>✅ Download CSV / PDF Reports</li>
-<li>✅ Many Groups, One Platform</li>
-<li>✅ Install on Any Device - Phone, Tablet, Laptop & Desktop</li>
-</ul>
-<p><b>Tech:</b> HTML, CSS, JavaScript, Firebase Firestore, EmailJS, GitHub Pages</p>
-<button onclick="window.open('https://allanmiclin-hub.github.io/Team-Allan-app/','_blank')">🔗 OPEN TA GROUP APP →</button>
-</div>
-
-<div class="proj">
-<h3>🛞 2. TA TYRE APP - Tyre Shop Sales, Stock & Profit</h3>
-<p><span class="badge">LIVE</span> <span class="badge dark">BUSINESS APP</span> <span class="badge">WEB APP</span></p>
-<p><b>Problem:</b> Tyre shops lose money because stock, sales, services and expenses are on paper. Boss cannot see profit, Sec cannot prove sales.</p>
-<p><b>Solution:</b> A shop system for Boss + Manager: stock in by size, sales with receipts, puncture services, expenses, who owes, and profit report.</p>
-<ul>
-<li>✅ Roles: Boss (Owner) / Manager / Worker - View Only</li>
-<li>✅ Stock In - Ordinary + Heavy Duty tyres by size</li>
-<li>✅ Sales with Brand, Qty, Receipt + Photo Proof + Pending Approval</li>
-<li>✅ Services - Puncture, Balancing, Fitting</li>
-<li>✅ Expenses - Wages, Lunch, General - Boss Only for Profit</li>
-<li>✅ Who Owes? + WhatsApp Reminders</li>
-<li>✅ Download PDF Profit Report - Boss Only</li>
-<li>✅ Install on Any Device - Phone, Tablet, Laptop & Desktop</li>
-</ul>
-<p><b>Tech:</b> HTML, CSS, JavaScript, Firebase, EmailJS, GitHub Pages</p>
-<button onclick="window.open('https://allanmiclin-hub.github.io/TA-TYRE--APP/','_blank')">🔗 OPEN TA TYRE APP →</button>
-</div>
-
-<p style="font-size:13px;color:#666;text-align:center">Both apps are REAL - used by real groups and customers, not just school examples.</p>
+<h3>🎓 Trainer - Practical + Theory</h3>
+<p>I train others not just to do, but to understand. HTML = Body, CSS = Beautify, JS = What Happens. Practical skills with real theory behind them.</p>
+<div><span class="tag">Training</span><span class="tag">Mentoring</span></div>
+<br><a class="btn dark" href="https://wa.me/254790027580?text=Hi%20Alain%2C%20I%20want%20training" target="_blank">Book Training →</a>
 </div>
 
 <div class="card">
-<h2>💪 My Skills</h2>
-<div class="skill"><b>HTML / CSS</b><div class="bar"><div class="fill" style="width:90%"></div></div></div>
-<div class="skill"><b>JavaScript</b><div class="bar"><div class="fill" style="width:85%"></div></div></div>
-<div class="skill"><b>Firebase / Databases</b><div class="bar"><div class="fill" style="width:80%"></div></div></div>
-<div class="skill"><b>Python</b><div class="bar"><div class="fill" style="width:75%"></div></div></div>
-<div class="skill"><b>GitHub / Version Control</b><div class="bar"><div class="fill" style="width:80%"></div></div></div>
-<div class="skill"><b>Testing & Debugging</b><div class="bar"><div class="fill" style="width:85%"></div></div></div>
-<div class="skill"><b>Security & User Roles</b><div class="bar"><div class="fill" style="width:80%"></div></div></div>
+<h3>🌍 International Company Website - Coming Soon</h3>
+<p>New project in progress for an international company. Professional website with services, projects, and future vision. English version first.</p>
+<div><span class="tag">Business Website</span><span class="tag">In Progress</span></div>
+<br><a class="btn dark" href="#contact">Ask About This →</a>
+</div>
 </div>
 
-<div class="card">
-<h2>💼 What I Can Do For You</h2>
-<p>✅ Build a Web App / website for your shop, group, church, or school - works on Phone, Laptop & Desktop</p>
-<p>✅ Build a group / stokvel management system like TA Group</p>
-<p>✅ Build a shop / sales system like TA Tyre</p>
-<p>✅ Fix / improve your existing app or website</p>
-<p>✅ IT Support - Install apps, fix login, train your team - 100% Remote</p>
-<p>✅ Cyber / Internet Cafe setup & support</p>
-<button class="green2" onclick="window.open('https://wa.me/254790027580?text=Hi Alain, I saw your portfolio. I want an app / website for my business. Can we talk?','_blank')">📲 ASK FOR A QUOTE ON WHATSAPP</button>
+<h2 id="skills">My <span>Skills</span></h2>
+<div class="skills">
+<span class="skill">HTML</span><span class="skill">CSS</span><span class="skill">JavaScript</span><span class="skill">GitHub</span><span class="skill">Vercel Deployment</span><span class="skill">Firebase Login</span><span class="skill">Web Design</span><span class="skill">Training</span><span class="skill">Business Apps</span>
 </div>
 
-<div class="card">
-<h2>📞 Contact</h2>
-<p>📲 WhatsApp Kenya: <b>+254 790 027 580</b><br>
-📲 WhatsApp SA: <b>+27 84 321 5164</b><br>
-📧 Email: allanmiclin@gmail.com<br>
-🌍 Working Worldwide - I Reach You Wherever You Are<br>
-💬 Contact me on WhatsApp / Email - I reply fast, wherever you are<br>
-🔗 Portfolio: This page</p>
-<p style="font-size:12px;color:#888">Available for: Freelance projects • IT Support • Junior Web / IT jobs • Internships - Remote Worldwide</p>
+<div class="contact" id="contact">
+<h2>Let's Work <span>Together</span></h2>
+<p>Do you own a CBO|Company? Do you need a website or an app for your business? Do you want training?</p>
+<a class="btn" href="https://wa.me/254790027580?text=Hi%20Alain%2C%20I%20saw%20your%20portfolio%2C%20I%20want%20to%20work%20with%20you" target="_blank">WhatsApp Me</a>
+<a class="btn blue" href="https://allan-page.vercel.app/" target="_blank">Team Allan Page</a>
+<p style="margin-top:15px;font-size:14px">📍 Flexible | Working Worldwide<br>Team Allan - Together We Rise</p>
 </div>
 
-<div class="footer">© 2026 Alain Miclin Sinkwiye • Team Allan • TOGETHER WE RISE</div>
-
+<footer>© 2026 Alain Miclin - Team Allan. Built with HTML, CSS & JavaScript.</footer>
+</div>
 </body>
 </html>
